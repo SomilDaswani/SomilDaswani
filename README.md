@@ -94,6 +94,9 @@ Currently obsessed with voice AI, real-time systems, and the uncomfortable gap b
 
 ---
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=SomilDaswani&theme=tokyonight&hide_border=true" />
-</div>
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SomilDaswani&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SomilDaswani&theme=tokyonight&hide_border=true" height="180" />
+</p>
